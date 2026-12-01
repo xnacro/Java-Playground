@@ -72,6 +72,7 @@ public class CyclicQueue {
         q.add(1);
         q.add(2);
         q.add(3);
+        q.add(4);
 
         while(!q.isEmpty()) {
             System.out.println("Removed = " + q.remove());
